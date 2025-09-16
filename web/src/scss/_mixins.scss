@@ -1,0 +1,99 @@
+// ============================
+// Media Query Mixins
+// ============================
+
+// Usage: @include respond-to(md) { ... }
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == xs {
+    @media (max-width: #{$breakpoint-sm - 1}) { @content; }
+  } @else if $breakpoint == sm {
+    @media (min-width: $breakpoint-sm) { @content; }
+  } @else if $breakpoint == md {
+    @media (min-width: $breakpoint-md) { @content; }
+  } @else if $breakpoint == lg {
+    @media (min-width: $breakpoint-lg) { @content; }
+  } @else if $breakpoint == xl {
+    @media (min-width: $breakpoint-xl) { @content; }
+  } @else if $breakpoint == xxl {
+    @media (min-width: $breakpoint-xxl) { @content; }
+  }
+}
+
+// ============================
+// Font Mixins
+// ============================
+
+// Usage: @include font-size(md);
+@mixin font-size($size) {
+  font-size: $size;
+  line-height: $line-height-md;
+}
+
+// Usage: @include font-heading;
+@mixin font-heading {
+  font-family: $font-family-heading;
+  font-weight: 600;
+}
+
+// ============================
+// Spacing / Margin / Padding
+// ============================
+
+// Usage: @include margin(top, md);
+@mixin margin($direction, $size) {
+  @if $direction == top { margin-top: $size; }
+  @else if $direction == right { margin-right: $size; }
+  @else if $direction == bottom { margin-bottom: $size; }
+  @else if $direction == left { margin-left: $size; }
+  @else if $direction == x { margin-left: $size; margin-right: $size; }
+  @else if $direction == y { margin-top: $size; margin-bottom: $size; }
+  @else if $direction == all { margin: $size; }
+}
+
+// Usage: @include padding(y, sm);
+@mixin padding($direction, $size) {
+  @if $direction == top { padding-top: $size; }
+  @else if $direction == right { padding-right: $size; }
+  @else if $direction == bottom { padding-bottom: $size; }
+  @else if $direction == left { padding-left: $size; }
+  @else if $direction == x { padding-left: $size; padding-right: $size; }
+  @else if $direction == y { padding-top: $size; padding-bottom: $size; }
+  @else if $direction == all { padding: $size; }
+}
+
+// ============================
+// Centering Helpers
+// ============================
+
+// Flex center horizontally & vertically
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Absolute center
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// ============================
+// Box Shadow
+// ============================
+
+@mixin box-shadow($level: md) {
+  @if $level == sm { box-shadow: $shadow-sm; }
+  @else if $level == md { box-shadow: $shadow-md; }
+  @else if $level == lg { box-shadow: $shadow-lg; }
+}
+
+// ============================
+// Transition
+// ============================
+
+@mixin transition($properties: all, $duration: 0.3s, $timing: ease) {
+  transition: $properties $duration $timing;
+}

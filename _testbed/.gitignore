@@ -1,0 +1,9 @@
+# Ignore database files
+data.db*
+
+# Keep cert and session directories but ignore their contents
+certs/*
+!certs/.keep
+
+sessions/*
+!sessions/.keep

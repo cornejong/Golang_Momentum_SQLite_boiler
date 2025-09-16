@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <meta name="titleFormat" content="{title} | {{.AppName}}" />
+    <title>{{.AppName}}</title>
+
+    <style>
+        *,::after,::before{box-sizing:border-box;margin:0;padding:0}body,html{height:100vh;margin:0;padding:0;font-family:system-ui,sans-serif;line-height:1.5}canvas,img,picture,svg,video{display:block;max-width:100%}button,input,select,textarea{font:inherit}a{text-decoration:none;color:inherit}ol,ul{list-style:none}
+    </style>
+
+    <link rel="stylesheet" href="/assets/_css/Main.css" />
+
+    {{.HMRClient}}
+</head>
+
+<body>
+    <div id="app" style="height: 100%"></div>
+    <script id="momentum-page-data" type="application/json">{{.PageData}}</script>
+    {{.HMRPreamble}}
+    <script type="module" src="/assets/_js/Main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+environment = "development"
+
+[database]
+name = "data.db"
+directory = "_testbed"
+
+[server]
+address = ":9090"
+host = "localhost"
+session_mode = "file"
+session_directory = "_testbed/sessions"
+certificate_directory = "_testbed/certs"
+
+[frontend]
+index_html_path = "./web/dist/index.html"
+vite_dev_server_url = "http://localhost:5173/assets/dist/"
+
+# NOT IMPLEMENTED YET, BUT GOOD TO KEEP IT AROUND
+[logging]
+level = "info"
+format = "text"
+output = "stdout"

@@ -1,0 +1,86 @@
+// ============================
+// Colors
+// ============================
+$color-primary: #3498db;
+$color-secondary: #2ecc71;
+$color-accent: #e67e22;
+$color-danger: #e74c3c;
+$color-warning: #f1c40f;
+$color-info: #1abc9c;
+$color-light: #f5f5f5;
+$color-dark: #2c3e50;
+$color-white: #ffffff;
+$color-black: #000000;
+
+// Grayscale
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+
+// ============================
+// Typography
+// ============================
+$font-family-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-family-heading: 'Montserrat', sans-serif;
+
+$font-size-xs: 0.75rem;   // 12px
+$font-size-sm: 0.875rem;  // 14px
+$font-size-md: 1rem;      // 16px
+$font-size-lg: 1.125rem;  // 18px
+$font-size-xl: 1.25rem;   // 20px
+$font-size-xxl: 1.5rem;   // 24px
+
+$line-height-sm: 1.2;
+$line-height-md: 1.5;
+$line-height-lg: 1.75;
+
+// ============================
+// Spacing / Layout
+// ============================
+$spacing-xs: 0.25rem;   // 4px
+$spacing-sm: 0.5rem;    // 8px
+$spacing-md: 1rem;      // 16px
+$spacing-lg: 1.5rem;    // 24px
+$spacing-xl: 2rem;      // 32px
+$spacing-xxl: 3rem;     // 48px
+
+// ============================
+// Breakpoints
+// ============================
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;
+
+// ============================
+// Z-Index
+// ============================
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-tooltip: 1060;
+
+// ============================
+// Border & Radius
+// ============================
+$border-radius-sm: 0.2rem;
+$border-radius-md: 0.4rem;
+$border-radius-lg: 0.8rem;
+$border-radius-round: 50%;
+$border-width: 1px;
+
+// ============================
+// Shadows
+// ============================
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15);
